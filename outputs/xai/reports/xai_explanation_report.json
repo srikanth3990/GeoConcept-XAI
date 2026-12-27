@@ -1,0 +1,62 @@
+{
+    "actual_class": "PermanentCrop",
+    "predicted_class": "PermanentCrop",
+    "prediction_confidence": 100.0,
+    "prediction_correct": true,
+    "most_sensitive_band": "B11",
+    "most_sensitive_band_score": 0.999995510484041,
+    "spectral_band_importance": [
+        {
+            "Band": "B11",
+            "Importance": 0.999995510484041
+        },
+        {
+            "Band": "B07",
+            "Importance": 0.9980278599541634
+        },
+        {
+            "Band": "B06",
+            "Importance": 0.8882637545466423
+        },
+        {
+            "Band": "B04",
+            "Importance": 0.8309165239334106
+        },
+        {
+            "Band": "B08",
+            "Importance": 0.47615861892700195
+        },
+        {
+            "Band": "B10",
+            "Importance": 0.462771475315094
+        },
+        {
+            "Band": "B03",
+            "Importance": 0.0021709799766540527
+        },
+        {
+            "Band": "B12",
+            "Importance": 0.0006024837493896484
+        },
+        {
+            "Band": "B05",
+            "Importance": 0.00034356117248535156
+        },
+        {
+            "Band": "B02",
+            "Importance": 1.3113021850585938e-06
+        },
+        {
+            "Band": "B09",
+            "Importance": 5.960464477539062e-07
+        },
+        {
+            "Band": "B8A",
+            "Importance": 3.5762786865234375e-07
+        },
+        {
+            "Band": "B01",
+            "Importance": 0.0
+        }
+    ]
+}

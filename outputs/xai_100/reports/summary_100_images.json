@@ -1,0 +1,42 @@
+{
+    "experiment": "GeoConcept-XAI 100 Image Explainability",
+    "number_of_images": 100,
+    "test_dataset_size": 4050,
+    "checkpoint": "C:\\GeoConcept-XAI\\outputs\\checkpoints\\geo_fusion_full_best.pth",
+    "device": "cpu",
+    "random_seed": 42,
+    "accuracy_on_selected_images": 90.0,
+    "average_prediction_confidence": 97.5,
+    "correct_predictions": 90,
+    "incorrect_predictions": 10,
+    "most_important_band": "B11",
+    "most_important_band_mean_score": 0.45707407236099246,
+    "least_important_band": "B09",
+    "class_distribution": {
+        "HerbaceousVegetation": 16,
+        "River": 14,
+        "AnnualCrop": 13,
+        "PermanentCrop": 13,
+        "Residential": 9,
+        "Pasture": 9,
+        "SeaLake": 7,
+        "Highway": 7,
+        "Forest": 6,
+        "Industrial": 6
+    },
+    "class_wise_accuracy": {
+        "AnnualCrop": 84.62,
+        "Forest": 83.33,
+        "HerbaceousVegetation": 81.25,
+        "Highway": 100.0,
+        "Industrial": 100.0,
+        "Pasture": 77.78,
+        "PermanentCrop": 92.31,
+        "Residential": 100.0,
+        "River": 92.86,
+        "SeaLake": 100.0
+    },
+    "total_experiment_time_seconds": 184.13,
+    "average_time_per_image_seconds": 1.84,
+    "mean_spatial_importance": 0.023515302687883377
+}

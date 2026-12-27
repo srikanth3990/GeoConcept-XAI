@@ -1,0 +1,45 @@
+GEOCONCEPT-XAI 100 IMAGE EXPLAINABILITY REPORT
+============================================================
+
+Images analysed: 100
+Test dataset size: 4050
+Accuracy on selected images: 90.00%
+Average prediction confidence: 97.50%
+Correct predictions: 90
+Incorrect predictions: 10
+Most important band: B11
+Least important band: B09
+
+CLASS-WISE ACCURACY
+----------------------------------------
+AnnualCrop: 84.62%
+Forest: 83.33%
+HerbaceousVegetation: 81.25%
+Highway: 100.00%
+Industrial: 100.00%
+Pasture: 77.78%
+PermanentCrop: 92.31%
+Residential: 100.00%
+River: 92.86%
+SeaLake: 100.00%
+
+OVERALL SPECTRAL IMPORTANCE
+----------------------------------------
+Band  Mean_Importance  Std_Importance  Median_Importance
+ B11         0.457074        0.467862       3.247201e-01
+ B10         0.385676        0.427648       1.358974e-01
+ B04         0.331735        0.452707       2.635747e-03
+ B07         0.269196        0.419891       5.665720e-04
+ B08         0.242237        0.390424       5.950928e-04
+ B02         0.239086        0.395130       4.570782e-04
+ B06         0.216855        0.376690       9.867549e-05
+ B12         0.175163        0.330541       7.136166e-04
+ B03         0.122150        0.298593       6.550550e-05
+ B8A         0.115228        0.298761       4.172325e-07
+ B01         0.098051        0.253693       7.748604e-07
+ B05         0.096236        0.267327       1.235902e-04
+ B09         0.011688        0.077750       2.384186e-07
+
+EXPERIMENT TIME
+----------------------------------------
+Total time: 184.13 seconds
